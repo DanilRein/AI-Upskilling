@@ -1,0 +1,10 @@
+# secrets and local config
+.env
+*.key
+credentials*.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
